@@ -42,10 +42,9 @@ const args = process.argv.slice(2);
 if (args.length === 0) {
   console.error("Error: Please provide text input as an argument");
   console.error("\nUsage examples:");
-  console.error('  npm run sentiment-analysis -- "Your text here"');
-  console.error("  npm run sentiment-analysis -- 'Your text here'");
-  console.error("  npm run sentiment-analysis -- Your text here");
-  console.error("  npm run sentiment-analysis -- --text 'Your text here'");
+  console.error("  npm run start -- 'Your text here'");
+  console.error("  npm run start -- Your text here");
+  console.error("  npm run start -- --text 'Your text here'");
   process.exit(1);
 }
 

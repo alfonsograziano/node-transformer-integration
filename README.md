@@ -43,8 +43,10 @@ This project showcases a hybrid architecture where:
 Run the Node.js application:
 
 ```bash
-npm run start -- "Node.js Loves Python!"
+npm run start -- 'Node.js Loves Python!'
 ```
+
+**Note**: Use single quotes (`'`) instead of double quotes (`"`) in zsh/bash to avoid issues with special characters like `!`.
 
 This will:
 1. Load the Python FastAPI application from `python-apps/fastapi_app.py`
@@ -64,7 +66,7 @@ This will:
 
 ## Available Scripts
 
-- `npm run start -- "Your text here"`: Analyzes sentiment of the provided text using the FastAPI endpoint
+- `npm run start -- 'Your text here'`: Analyzes sentiment of the provided text using the FastAPI endpoint
 - `npm run preload-model`: Downloads and caches the sentiment analysis model (automatically run during setup)
 
 ## Dependencies
