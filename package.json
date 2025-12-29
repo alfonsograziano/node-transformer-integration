@@ -1,0 +1,20 @@
+{
+  "name": "node-transformers-integration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "tsx index.ts",
+    "check-deps": "tsx check-dependencies.ts",
+    "preload-model": ".venv/bin/python python-apps/download_model.py"
+  },
+  "dependencies": {
+    "@platformatic/python-node": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.7.0",
+    "typescript": "^5"
+  }
+}
